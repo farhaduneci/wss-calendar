@@ -106,7 +106,7 @@ def main():
         print(f["file"], len(events), "events")
     updated = max(e["_state"]["modified"] for e in events)
     page = Template((ROOT / "templates/index.html").read_text()).substitute(
-        calendar_name=meta["calendar_name"], site=meta["site"], stream_url=meta["stream_url"], feeds="\n".join(cards),
+        calendar_name=meta["calendar_name"], site=meta["site"], stream_url=meta["stream_url"], repo_url=meta["repo_url"], feeds="\n".join(cards),
         updated=datetime.strptime(updated, "%Y%m%dT%H%M%SZ").strftime("%Y-%m-%d %H:%M UTC"))
     (dist / "index.html").write_text(page)
     (dist / "_headers").write_text((ROOT / "templates/_headers").read_text())

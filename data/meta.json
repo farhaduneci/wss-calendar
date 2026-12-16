@@ -15,5 +15,6 @@
       "name": "All sessions",
       "about": "Every session on the timeline. Sessions that run at the same time are separate events."
     }
-  ]
+  ],
+  "repo_url": "https://github.com/farhaduneci/wss-calendar"
 }
