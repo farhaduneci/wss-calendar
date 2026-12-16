@@ -1,0 +1,19 @@
+{
+  "calendar_name": "11th WSS (Sharif)",
+  "calendar_desc": "Unofficial calendar for the 11th Winter Seminar Series. Times are Tehran time. Source: https://wss-sharif.com/timeline",
+  "timezone": "Asia/Tehran",
+  "site": "https://wss-sharif.com",
+  "stream_url": "https://wss-sharif.com/dashboard/stream",
+  "venue": "Sharif University of Technology, Azadi Street, Tehran, Iran",
+  "map_url": "https://maps.app.goo.gl/oGLAVseFLrysarjG6",
+  "uid_domain": "wss-calendar.invalid",
+  "prodid": "-//wss-calendar//EN",
+  "host": "wss-calendar.softwarexplore.workers.dev",
+  "feeds": [
+    {
+      "file": "all.ics",
+      "name": "All sessions",
+      "about": "Every session on the timeline. Sessions that run at the same time are separate events."
+    }
+  ]
+}

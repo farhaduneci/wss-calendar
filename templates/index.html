@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$calendar_name calendar</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem;color:#1a1a1a}
+h1{font-size:1.5rem}.feed{border:1px solid #ccc;border-radius:8px;padding:1rem;margin:1rem 0}
+.feed h2{margin:0 0 .25rem;font-size:1.1rem}a.btn{display:inline-block;background:#1a73e8;color:#fff;padding:.4rem .8rem;border-radius:6px;text-decoration:none;margin:.25rem .25rem 0 0}
+a.alt{background:#eee;color:#1a1a1a}code{background:#f2f2f2;padding:0 .25rem;word-break:break-all}small{color:#555}
+</style>
+</head>
+<body>
+<h1>$calendar_name</h1>
+<p>Unofficial calendar of the 11th Winter Seminar Series, December 17-18, 2026. Times are Tehran time (UTC+3:30) and show in your own timezone. Source: <a href="$site/timeline">$site/timeline</a>. Not run by the organizers.</p>
+<p><strong>Subscribe, do not import.</strong> A subscribed calendar picks up schedule changes; an imported file is a frozen copy. Google refreshes subscriptions about once a day, so changes can take hours to show.</p>
+$feeds
+<h2>Other calendar apps</h2>
+<p>Apple Calendar, Outlook and others: use the <code>webcal://</code> link or paste the <code>.ics</code> address into "Subscribe to calendar" / "Add from URL".</p>
+<h2>Online sessions</h2>
+<p>Online sessions need a registration. Join links are in your <a href="$stream_url">WSS dashboard</a> and open 15 minutes before each session.</p>
+<p><small>Last data change: $updated. Day 2 runs two sessions in parallel; each is its own event.</small></p>
+</body>
+</html>

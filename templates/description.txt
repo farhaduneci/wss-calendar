@@ -1,0 +1,6 @@
+$mode_line
+$people
+$abstract
+
+Details: $url
+$join_line

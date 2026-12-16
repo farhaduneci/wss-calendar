@@ -1,0 +1,10 @@
+{
+  "_note": "Timeline entries with no detail page. Times from https://wss-sharif.com/timeline, Tehran time.",
+  "events": [
+    {"id": "registration", "kind": "registration", "title": "Registration", "start": "2026-12-17T08:00:00+03:30", "end": "2026-12-17T09:00:00+03:30", "mode": "In person", "path": "/timeline"},
+    {"id": "lunch", "kind": "lunch", "title": "Lunch", "start": "2026-12-17T12:45:00+03:30", "end": "2026-12-17T13:30:00+03:30", "mode": "In person", "path": "/timeline"},
+    {"id": "poster-session", "kind": "poster", "title": "Poster Session", "start": "2026-12-17T13:30:00+03:30", "end": "2026-12-17T15:30:00+03:30", "mode": "In person", "path": "/poster-session", "abstract": "Selected posters are displayed at the venue; presenters stand beside their work to talk with visitors and judges. Audience choice voting for registered in-person attendees."},
+    {"id": "lab-lounge", "kind": "lab-lounge", "title": "Lab Lounge", "start": "2026-12-17T13:30:00+03:30", "end": "2026-12-17T15:30:00+03:30", "mode": "In person", "path": "/lab-lounge", "location": "Computer Engineering faculty, Sharif University of Technology", "abstract": "Walk from lab to lab: pick up brochures, talk with lab members, ask questions and find the lab that matches your interests. Runs alongside the poster session."},
+    {"id": "closing", "kind": "closing", "title": "Closing ceremony", "start": "2026-12-17T20:30:00+03:30", "end": "2026-12-17T21:00:00+03:30", "mode": "In person", "path": "/timeline"}
+  ]
+}

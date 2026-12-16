@@ -1,0 +1,490 @@
+{
+  "source": "https://wss-sharif.com/timeline",
+  "events": [
+    {
+      "id": "seminars-322",
+      "path": "/seminars/322",
+      "kind": "seminar",
+      "timeline_pos": 0,
+      "title": "P, NP, and AI",
+      "start": "2026-12-17T09:00:00+03:30",
+      "end": "2026-12-17T10:00:00+03:30",
+      "mode": "In person",
+      "performers": [
+        {
+          "name": "Can't be announced",
+          "title": "Affiliation withheld",
+          "org": null
+        }
+      ],
+      "abstract": "In this talk, we start from the foundations of theoretical computer science and survey its central questions, beginning with the P vs NP problem. We then zoom into fine-grained complexity, a recent area that studies the exact time complexity of polynomial-time problems, and present our results in this area. Finally, we zoom back out and discuss the impact of recent advances in AI on research in theoretical computer science.\nThe talk is aimed at three groups: a general audience interested in theoretical computer science, researchers interested in working on fine-grained complexity, and those interested in how AI is changing today's research."
+    },
+    {
+      "id": "seminars-320",
+      "path": "/seminars/320",
+      "kind": "seminar",
+      "timeline_pos": 1,
+      "title": "Learning the World, Not Just the Agent",
+      "start": "2026-12-17T10:15:00+03:30",
+      "end": "2026-12-17T11:15:00+03:30",
+      "mode": "Hybrid: in person and online",
+      "performers": [
+        {
+          "name": "Hossein Hojjat",
+          "title": "Assistant Professor",
+          "org": "Tehran Institute for Advanced Studies"
+        }
+      ],
+      "abstract": "As we move toward the super-agentic era, much of the attention in artificial intelligence is devoted to developing agents that can learn, reason, and act autonomously. Yet an equally important question is how to model the complex environments in which these agents operate. Reinforcement learning relies heavily on simulators to generate the vast number of interactions required for training. However, realistic simulators are often computationally expensive, difficult to understand, and governed by implicit behavioral rules embedded in complex software implementations.\nIn this talk, I explore how automata learning can uncover the hidden behavioral structure of such environments. By analyzing recorded interactions between agents and their environment, we can automatically infer compact, interpretable, and computationally efficient formal models. Using a real-world multi-agent simulation framework as a case study, I discuss the practical challenges of learning from messy execution traces and demonstrate how classical automata learning techniques can be adapted to address them.\nThe talk highlights a broader opportunity at the intersection of formal methods and artificial intelligence: learning not only how agents should behave, but also the rules of the worlds in which they operate. This perspective opens new avenues for scalable reinforcement learning and the development of more interpretable and trustworthy autonomous systems."
+    },
+    {
+      "id": "seminars-327",
+      "path": "/seminars/327",
+      "kind": "seminar",
+      "timeline_pos": 2,
+      "title": "TurboQuant: online vector quantization with near optimal distortion rate",
+      "start": "2026-12-17T11:30:00+03:30",
+      "end": "2026-12-17T12:15:00+03:30",
+      "mode": "Hybrid: in person and online",
+      "performers": [
+        {
+          "name": "Amir Zandieh",
+          "title": "Staff Research Scientist",
+          "org": "Google"
+        }
+      ],
+      "abstract": "Vector quantization, a problem rooted in Shannon’s source coding, aims to quantize high-dimensional Euclidean vectors while minimizing distortion in their geometric structure. We propose TURBOQUANT to address both mean-squared error (MSE) and inner product distortion, overcoming limitations of existing methods that fail to achieve optimal distortion rates. Our data-oblivious algorithms, suitable for online applications, achieve near-optimal distortion rates (within a small constant factor) across all bit-widths and dimensions. TURBOQUANT achieves this by randomly rotating input vectors, inducing a concentrated Beta distribution on coordinates, and leveraging the near-independence of distinct coordinates in high dimensions to simply apply optimal scalar quantizers per each coordinate. Recognizing that MSE-optimal quantizers introduce bias in inner product estimation, we propose a two-stage approach: applying an MSE quantizer followed by a 1-bit Quantized JL (QJL) transform on the residual, resulting in an unbiased inner product quantizer. We also provide a formal proof of the information-theoretic lower bounds on best achievable distortion rate by any vector quantizer, demonstrating that TURBOQUANT closely matches these bounds, differing only by a small constant (≈2.7) factor. Experimental results validate our theoretical findings, showing that for KV cache quantization, we achieve absolute quality neutrality with 3.5 bits per channel and marginal quality degradation with 2.5 bits per channel. Furthermore, in nearest neighbor search tasks, our method outperforms existing product quantization techniques in recall while reducing indexing time to virtually zero."
+    },
+    {
+      "id": "seminars-323",
+      "path": "/seminars/323",
+      "kind": "seminar",
+      "timeline_pos": 3,
+      "title": "Inside a Crypto Exchange: The Engineering of Security and Trust",
+      "start": "2026-12-17T12:15:00+03:30",
+      "end": "2026-12-17T12:45:00+03:30",
+      "mode": "Hybrid: in person and online",
+      "performers": [
+        {
+          "name": "Behnam Heydari",
+          "title": "Tech Lead Manager",
+          "org": "Nobitex"
+        }
+      ],
+      "abstract": "Inside a Crypto Exchange: The Engineering of Security and Trust\r\nAbstract\r\nCryptocurrency exchanges bring together demanding engineering challenges in trading, asset management, and security. Behind every trade, deposit, and withdrawal lies a complex ecosystem of financial systems, blockchain infrastructure, and engineering decisions—all working together to protect users’ assets and ensure the reliability of the platform.\nBut what does it take to build and operate such a system? How are digital assets managed securely at scale? How are private keys protected and transactions authorized? What happens when software vulnerabilities, human error, or failures in distributed systems threaten the integrity of financial operations?\nIn this 30-minute talk, we will take a look inside a crypto exchange from an engineering perspective. Through practical examples and real-world operational scenarios, we will explore wallet architecture, private key management, transaction signing, and the challenges of building secure and reliable financial infrastructure on top of blockchain networks. We will also discuss how engineering research, architectural trade-offs, and practical problem-solving shape the systems behind today’s digital asset platforms. We will briefly touch on potential quantum threats to digital signatures, post-quantum cryptography, and the practical challenges of migration.\nThe session will conclude with a brief introduction to a security challenge. Participants can put their problem-solving skills to the test after the talk, earn points, and compete for cash prizes, with further details available at the company booth."
+    },
+    {
+      "id": "round-tables-316",
+      "path": "/round-tables/316",
+      "kind": "round-table",
+      "timeline_pos": 4,
+      "title": "Beyond Automation: How AI Agents Are Redefining Markets, Work, and Human Opportunity",
+      "start": "2026-12-17T15:30:00+03:30",
+      "end": "2026-12-17T17:30:00+03:30",
+      "mode": "Hybrid: in person and online",
+      "performers": [
+        {
+          "name": "Mohammad Shokoohi-Yekta",
+          "title": "AI Director",
+          "org": "Snapp"
+        },
+        {
+          "name": "Mojtaba Akbarzadeh",
+          "title": "CTO",
+          "org": "Nobitex"
+        },
+        {
+          "name": "Arezou Keshavarz",
+          "title": "Staff Software Engineer",
+          "org": "Google"
+        },
+        {
+          "name": "Foad Aboutorabi",
+          "title": "AI Lead",
+          "org": "TAPSI"
+        },
+        {
+          "name": "Mohammad Mahdi Shokri",
+          "title": "Co-founder & CEO",
+          "org": "Mori"
+        }
+      ],
+      "abstract": "As AI and autonomous agents become increasingly integrated into businesses, they are reshaping not only how companies operate, but also how markets evolve and value is created. While automation raises concerns about the future of existing jobs, it also opens up new opportunities, business models, and roles for people. This panel explores how industries are adapting to these changes, what the next generation of markets and workplaces might look like, and where human skills and contributions will remain essential or take on entirely new forms.\nWhy this topic: AI agents are moving from research demos into real products and workflows. The conversation is no longer only about what the technology can do, but about how companies organize work around it, and what that means for people entering the job market. For an audience of computer science students and young researchers, these are practical questions about their own careers."
+    },
+    {
+      "id": "seminars-321",
+      "path": "/seminars/321",
+      "kind": "seminar",
+      "timeline_pos": 5,
+      "title": "TransferBreaker: Breaking Adversarial Transferability in Fine-Tuned Speech Recognition",
+      "start": "2026-12-17T17:45:00+03:30",
+      "end": "2026-12-17T18:45:00+03:30",
+      "mode": "Hybrid: in person and online",
+      "performers": [
+        {
+          "name": "Mohammad Hossein Rohban",
+          "title": "Associate Professor in Computer Engineering",
+          "org": "Sharif University of Technology"
+        }
+      ],
+      "abstract": "Many organizations fine-tune publicly available pretrained Automatic Speech Recognition (ASR) models and deploy them in black-box settings, assuming limited access provides protection. We show this assumption is fragile: adversarial perturbations crafted on the public base model transfer effectively to fine-tuned target models, severely degrading performance and posing concerns for safety-critical applications. We propose TransferBreaker, a unified fine-tuning framework that suppresses adversarial transfer by integrating Base Adversarial Fine-Tuning, which restricts adversarial training to base-effective perturbations; Latent Jacobian Regularization, which enforces latent-space invariance by suppressing adversarially sensitive directions; and HybridGrad-AFT, which improves robustness against adaptive attacks by interpolating transferable perturbations from base and target gradients. We theoretically justify all components and evaluate TransferBreaker across three languages and four large ASR models, reducing adversarial WER from 92.6 to 27.8."
+    },
+    {
+      "id": "seminars-329",
+      "path": "/seminars/329",
+      "kind": "seminar",
+      "timeline_pos": 6,
+      "title": "Real World Problem Solving Using AI (*) Using AI (**)",
+      "start": "2026-12-17T19:00:00+03:30",
+      "end": "2026-12-17T19:30:00+03:30",
+      "mode": "Hybrid: in person and online",
+      "performers": [
+        {
+          "name": "Pooria Joulani",
+          "title": "Principal Data Scientist",
+          "org": "TAPSI"
+        }
+      ],
+      "abstract": "The real world challenges our scientific theories and engineering practices to the core.\nIn this talk, I present two such challenges:\nHow reinforcement learning fails to solve a natural online decision making problem.\nWhen engineering best-practices, whether applied or ignored, can further delay a project.\nI argue that these challenges, once attacked at their foundation, present some of the deepest, most valuable learning experiences.\nTo that end, I describe novel solutions for the two case studies:\nAdjusting the business lens, the mathematical model, and the AI (*) architecture.\nAdopting, and inventing, best practices given the context of the problem.\nAlong the way, I also build a case for how agentic AI (**) fits in this picture, and how it evolves the role of the researcher and the engineer, from specification, to implementation, to maintenance."
+    },
+    {
+      "id": "seminars-318",
+      "path": "/seminars/318",
+      "kind": "seminar",
+      "timeline_pos": 7,
+      "title": "Understanding Creativity: From Human Cognition to Large Language Models",
+      "start": "2026-12-17T19:30:00+03:30",
+      "end": "2026-12-17T20:30:00+03:30",
+      "mode": "Hybrid: in person and online",
+      "performers": [
+        {
+          "name": "Yadollah Yaghoobzadeh",
+          "title": "Assistant Professor of Electrical and Computer Engineering",
+          "org": "University of Tehran"
+        }
+      ],
+      "abstract": "Creativity is a central aspect of human intelligence, enabling us to generate new ideas, establish unexpected connections, and solve problems in novel ways. The emergence of large language models (LLMs) opens new opportunities for studying creativity while raising fundamental questions about its nature, underlying mechanisms, and evaluation.\nIn this talk, we explore creativity from the perspectives of human cognition and artificial intelligence, discussing what we can learn from theories of human creativity to better understand the creative capabilities and limitations of LLMs. Drawing on recent developments and ongoing research, we examine challenges and opportunities in understanding, evaluating, and enhancing creativity in artificial systems. We also discuss how the study of machine creativity may offer new perspectives on human creativity itself."
+    },
+    {
+      "id": "seminars-311",
+      "path": "/seminars/311",
+      "kind": "seminar",
+      "timeline_pos": 8,
+      "title": "Embodied Cognition after Large Language Models: What We Missed, and What Still Makes a Difference",
+      "start": "2026-12-18T09:00:00+03:30",
+      "end": "2026-12-18T10:00:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Tom Froese",
+          "title": "Associate Professor",
+          "org": "Okinawa Institute of Science and Technology"
+        }
+      ],
+      "abstract": "For decades, embodied and enactive approaches to cognitive science argued that meaning is grounded in the life of an organism, and that AI systems without a living body would never master the open-ended relevance of human language. Large language models now display a kind of linguistic competence that this tradition, to which I have contributed, long deemed impossible. In this talk I trace the history of embodied and enactive AI, from Dreyfus's critique of symbolic AI to the design principles of enactive AI, and ask why we did not see the current breakthroughs coming. I argue that we face an AI dilemma: either frontier models are capable of sense-making despite lacking biological embodiment, or human-like linguistic competence does not require sense-making after all. I defend the first option: their linguistic competence should be recognized as a novel, non-biological form of sense-making. This raises a harder question: how could we tell whether agency or consciousness is present? Drawing on irruption theory, I propose that the question is not what an AI system is made of, but what difference its own activity makes. A theory of agency or consciousness should explain how the presence of conscious agency makes a measurable difference compared to its absence. I close with candidate signatures of such differences in artificial systems, from the geometry of embedding spaces to hardware-level indeterminism, as open problems for computer scientists."
+    },
+    {
+      "id": "seminars-315",
+      "path": "/seminars/315",
+      "kind": "seminar",
+      "timeline_pos": 9,
+      "title": "Robotic Manipulation Research Aiming for Industrial Applications",
+      "start": "2026-12-18T09:00:00+03:30",
+      "end": "2026-12-18T10:00:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Kensuke Harada",
+          "title": "Professor",
+          "org": "Osaka University"
+        }
+      ],
+      "abstract": "Japan’s working-age population is projected to fall. This makes robotic automation of manual tasks increasingly urgent. However, many real-world tasks remain difficult for robots, especially high-mix, low-volume assembly and the handling of diverse everyday objects. Humans perform these tasks easily by drawing on large amounts of tacit knowledge.\nIn this talk, I will introduce our research on robotic manipulation for industrial applications. First, I will present assembly planning that generates robot motions directly from graphical instruction manuals. Next, I will show learning-based bin-picking for parts supply and for recycling, including the picking of entangled wire harnesses. Our methods clearly outperform prior approaches in success rate and picking throughput. I will then discuss how to reduce the cost of system integration, which is a major barrier to deploying robots. As a solution, I will describe a shared knowledge database of objects, hands and motions. Finally, I will present the automation of liquid dispensing in chemical and biological experiments."
+    },
+    {
+      "id": "seminars-306",
+      "path": "/seminars/306",
+      "kind": "seminar",
+      "timeline_pos": 10,
+      "title": "Formal Verification and Runtime Assurance of Distributed Cyber-Physical Systems",
+      "start": "2026-12-18T10:15:00+03:30",
+      "end": "2026-12-18T11:15:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Marjan Sirjani",
+          "title": "Professor of Software Engineering",
+          "org": "Mälardalen University"
+        }
+      ],
+      "abstract": "Distributed timed systems such as autonomous vehicles, industrial controllers, and collaborative robots must operate correctly despite concurrency, timing uncertainty, faults, and dynamic environments. In this talk, I will present our work on combining model analysis , formal verification, and runtime assurance for trustworthy distributed systems.\r\nWe use actor-based modeling and verification to capture asynchronous and real-time behavior and analyze safety, timing, and fault-tolerance properties. I will illustrate how formal verification revealed subtle inconsistencies in distributed redundant controller algorithms and how verification results can guide systematic test design. I will also present our work on runtime monitoring and anomaly detection using lightweight “Tiny Twins” derived automatically from formally verified models. In addition, I will show our recent results on using static analysis of actor programs to prove their behavioral equivalence. Timed Rebeca and its associated tools are used as a primary testbed for studying theories and developing automated analysis techniques for actor programs and actor-based systems. The talk concludes with reflections on scalability and abstraction."
+    },
+    {
+      "id": "seminars-312",
+      "path": "/seminars/312",
+      "kind": "seminar",
+      "timeline_pos": 11,
+      "title": "The Dual Revolution of AI: Technological Transformation and Human Decentering",
+      "start": "2026-12-18T10:15:00+03:30",
+      "end": "2026-12-18T11:15:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Erik Cambria",
+          "title": "Professor of Artificial Intelligence",
+          "org": "Nanyang Technological University"
+        }
+      ],
+      "abstract": "AI is often described as the fourth technological revolution, following the agricultural, industrial, and internet revolutions. However, beyond its technological impact, AI also represents a fourth major decentering shift in human history. After Copernicus displaced humans from the center of the universe, Darwin from the summit of biological life, and Freud from the center of the mind, AI now challenges humanity’s presumed monopoly on intelligence. By examining AI through historical, philosophical, technological, and societal lenses, this research (co-authored by Nobel Laureate Geoffrey Hinton) explores the rise of cognitive decentering and its implications. More info at https://link.springer.com/10.1007/s12559-026-10569-8"
+    },
+    {
+      "id": "seminars-307",
+      "path": "/seminars/307",
+      "kind": "seminar",
+      "timeline_pos": 12,
+      "title": "Mind the Language",
+      "start": "2026-12-18T11:30:00+03:30",
+      "end": "2026-12-18T12:30:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Behrooz Nobakht",
+          "title": "Senior Staff Engineer",
+          "org": "Atlassian"
+        }
+      ],
+      "abstract": "Every advance in software has been a climb up a ladder of abstraction, from hardware control to procedural code, managed runtimes, cloud-scale systems, and now intent expressed in natural language. Each step worked because it gave us a stable intermediate form to build on.\r\nLarge language models raise an old question in a sharper form: what language do we use to say what we mean, and who checks that we said it? Natural language is among the most ambiguous languages we have, and the ambiguity does not vanish when a machine writes the code. It moves to the boundary where intent becomes formal.\r\nThis talk argues that the durable artifact is no longer the code but the spec and its proof, and that deciding which laws matter stays with us. A tale of experience, a system for diagnosing failures from evidence, makes this concrete. The closing message is simple: you choose your language, and what you can do is defined by that choice, together with its limitations and shortcomings."
+    },
+    {
+      "id": "seminars-319",
+      "path": "/seminars/319",
+      "kind": "seminar",
+      "timeline_pos": 13,
+      "title": "Computational Origami in Multidisciplinary Research",
+      "start": "2026-12-18T11:30:00+03:30",
+      "end": "2026-12-18T12:30:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Kiumars Sharifmoghaddam",
+          "title": "Postdoctoral Researcher",
+          "org": "TU Wien"
+        }
+      ],
+      "abstract": "Origami, the art of paper folding, provides a fascinating meeting point between geometry, computation, and physical design. Beyond its traditional forms, computational origami investigates the mathematical principles underlying folding structures and develops algorithms and tools for their construction, analysis, and deformation.\nIn this talk, I will present an overview of my research at the intersection of geometric algorithms, computational design, and origami-inspired structures. Through examples of flexible polyhedral surfaces, rigid-foldable meshes, and deployable structures, I will illustrate how geometric questions lead to computational challenges, and how mathematical models can be transformed into interactive design tools and physical applications.\nThe talk will also highlight the role of multidisciplinary collaboration in this research, connecting mathematics and computer science with architecture and engineering, and demonstrating how ideas from different fields can inspire new geometric constructions and design possibilities."
+    },
+    {
+      "id": "seminars-310",
+      "path": "/seminars/310",
+      "kind": "seminar",
+      "timeline_pos": 14,
+      "title": "Security of Cryptographic Implementations",
+      "start": "2026-12-18T13:30:00+03:30",
+      "end": "2026-12-18T14:30:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Amir Moradi",
+          "title": "Professor of Implementation Security",
+          "org": "TU Darmstadt"
+        }
+      ],
+      "abstract": "The talk will review the basics of information security and cryptography, and focus on security of their implementations. More precisely, the basics of side-channel analysis attacks and mitigation techniques will be presented."
+    },
+    {
+      "id": "seminars-324",
+      "path": "/seminars/324",
+      "kind": "seminar",
+      "timeline_pos": 15,
+      "title": "Ml4Science benchmarking",
+      "start": "2026-12-18T13:30:00+03:30",
+      "end": "2026-12-18T14:30:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Gholamali Aminian",
+          "title": "Research Associate",
+          "org": "The Alan Turing Institute"
+        }
+      ],
+      "abstract": "ML4SCIENCE-BENCH: Benchmarking Autonomous\r\nAgents on End-to-End Machine Learning for Science"
+    },
+    {
+      "id": "seminars-308",
+      "path": "/seminars/308",
+      "kind": "seminar",
+      "timeline_pos": 16,
+      "title": "Private Synthetic Data: Choosing Which Relationships Survive",
+      "start": "2026-12-18T14:45:00+03:30",
+      "end": "2026-12-18T15:45:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Mostafa Milani",
+          "title": "Assistant Professor of Computer Science",
+          "org": "Western University"
+        }
+      ],
+      "abstract": "Protecting individual privacy is a central challenge in data sharing and analysis. Differential privacy provides a rigorous mathematical framework for extracting useful information from sensitive data while limiting what the results reveal about any individual. Synthetic data offers a practical approach: a single differentially private release can support many downstream analyses without further access to the original data. This talk reviews the foundations of differential privacy and existing methods for private synthetic data generation, including approaches based on noisy statistical measurements and probabilistic models. It discusses their trade-offs in privacy, statistical accuracy, and computational cost. I will also briefly present our work on removing spurious correlations during synthesis, using conditional independence constraints to preserve useful relationships while excluding unwanted dependencies."
+    },
+    {
+      "id": "seminars-325",
+      "path": "/seminars/325",
+      "kind": "seminar",
+      "timeline_pos": 17,
+      "title": "Modeling Reality",
+      "start": "2026-12-18T14:45:00+03:30",
+      "end": "2026-12-18T15:45:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Can't be announced",
+          "title": "Affiliation withheld",
+          "org": null
+        }
+      ],
+      "abstract": "How do we go from teaching models to render a scene to teaching them to understand physics?\nMy research began with 3D scene representations and rendering, evolved into visual generative modeling, and ultimately led me to physical AI, where I now work on world foundation models. While 3D reconstruction, image generation, and robotics simulation might look like separate tracks, they are all chasing the same goal: building richer, more capable representations of reality.\nIn this talk, I will trace the evolution from 3D vision and visual synthesis to world foundation models, exploring how learned world representations are transforming the way we develop, train, and evaluate intelligent systems in the physical world."
+    },
+    {
+      "id": "seminars-305",
+      "path": "/seminars/305",
+      "kind": "seminar",
+      "timeline_pos": 18,
+      "title": "I am therefore I think",
+      "start": "2026-12-18T16:00:00+03:30",
+      "end": "2026-12-18T17:00:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Karl Friston",
+          "title": "Professor of Imaging Neuroscience",
+          "org": "University College London"
+        }
+      ],
+      "abstract": "how can we understand ourselves as sentient creatures? And what are the principles that underwrite sentient behaviour? This presentation uses the free energy principle to furnish an account in terms of active inference. First, we will try to understand sentience from the point of view of physics; in particular, the properties that self-organizing systems—that distinguish themselves from their lived world—must possess. This formulation is based on the following arguments: if a system can be differentiated from its external milieu, then its internal and external states must be conditionally independent. Crucially, this independence equips internal states with an information geometry, pertaining to probabilistic beliefs about something, namely external states. In short, internal states will appear to infer—and act on—their world to preserve their integrity. This leads to a Bayesian mechanics, which can be neatly summarized as self-evidencing. In the second half of the talk, we will unpack these ideas using simulations of Bayesian belief updating in the brain and relate them to predictive processing and how we respond to affordances in our world."
+    },
+    {
+      "id": "seminars-309",
+      "path": "/seminars/309",
+      "kind": "seminar",
+      "timeline_pos": 19,
+      "title": "Specializing the End-Host Stack: a Journey from Software to Hardware",
+      "start": "2026-12-18T16:00:00+03:30",
+      "end": "2026-12-18T17:00:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Gianni Antichi",
+          "title": "Associate Professor",
+          "org": "Politecnico di Milano"
+        }
+      ],
+      "abstract": "The end-host network stack has become a rich programmable ecosystem, spanning user space, the kernel, and the NIC. Specializing this stack (i.e, moving the right logic to the right layer) is now the primary path to performance. But making the right specialization decisions is hard: it requires understanding a complex interplay of programming models, hardware capabilities, and workload characteristics. In this talk, I will take you through our journey exploring this space. I will first show why automatically deciding what to offload to the kernel is more difficult than it appears, and what that failure taught us about eBPF as a platform. I will then present our systematic study of eBPF performance, revealing how hook selection, program execution, and working set size each impose hidden costs that compound in unexpected ways. Building on these insights, I will introduce Beeswax, a runtime system that hides memory latency in eBPF programs through batched execution and prefetch-aware data structures, recovering up to 99% of lost throughput. Finally, I will present Cachepolis, a NIC-OS co-design that gives applications control over how incoming packet data lands in the CPU cache — turning a blunt hardware mechanism into a precise, application-defined policy. Throughout, I will show how our open-source hardware platform has been the foundation that made this research possible, and invite the audience to build on it."
+    },
+    {
+      "id": "seminars-314",
+      "path": "/seminars/314",
+      "kind": "seminar",
+      "timeline_pos": 20,
+      "title": "Function-as-a-Service at 12 Years of Age: From Research Utopia to Research Pragmatism",
+      "start": "2026-12-18T17:15:00+03:30",
+      "end": "2026-12-18T18:15:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Boris Grot",
+          "title": "Professor of Computer Systems and Architecture",
+          "org": "University of Edinburgh"
+        }
+      ],
+      "abstract": "Since its inception 12 years ago, serverless computing (specifically, FaaS) has transitioned from a radical trend to an infrastructure staple. The vast inefficiencies inherent in the serverless model gave rise to a vast body of research. Alas, many promising ideas turned out to be overly disruptive and failed to see industry adoption, leading to a view that the serverless research landscape has plateaued.\nIn this talk, I will argue that the rigidity of commercial FaaS infrastructure is not a dead end for research, but rather an opportunity to thrive within confines with exciting use cases, system challenges, and research opportunities. I will demonstrate how we can build impactful systems not by trying to rewire the provider's fabric, but by designing intelligent application-layer solutions."
+    },
+    {
+      "id": "seminars-328",
+      "path": "/seminars/328",
+      "kind": "seminar",
+      "timeline_pos": 21,
+      "title": "Game-Theoretic Perspectives on Multiagent Learning: Past, Present, and Future",
+      "start": "2026-12-18T17:15:00+03:30",
+      "end": "2026-12-18T18:15:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Marc Lanctot",
+          "title": "Independent Researcher",
+          "org": null
+        }
+      ],
+      "abstract": "In this talk, I will present the role that games and game theory have played in AI and multiagent reinforcement learning, with a slight focus on fully general agents and the mixed motive case. I will broadly cover three phases. First, I will cover fundamentals from the past and why they're still relevant, including how naive applications of multiagent RL can lead to overfitting and how population-based trained relates to classical game-theoretic algorithms. Second, I will show some recent results including training language model to play chess with search and code world models for game-theoretic reasoning. Finally, I will touch on what we can expect to see in the coming years and how games, game theory, and strategic decision-making might continue to inform the future of AI."
+    },
+    {
+      "id": "seminars-313",
+      "path": "/seminars/313",
+      "kind": "seminar",
+      "timeline_pos": 22,
+      "title": "The Sustainable Cloud: Aligning Profit, Productivity, and the Planet",
+      "start": "2026-12-18T18:30:00+03:30",
+      "end": "2026-12-18T19:30:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Mohammad Shahrad",
+          "title": "Assistant Professor",
+          "org": "University of British Columbia"
+        }
+      ],
+      "abstract": "Cloud computing has made deploying applications at planetary scale almost effortless, but that very ease often creates inefficiencies in how resources are allocated and used. Characterizing production cloud-native settings, we found many sources of inefficiencies as well as opportunities for automated configuration and resource management. When provider-level automation falls short, lightweight developer tools and middleware can help close the gap, improving efficiency and predictability. As the global footprint of this sector is growing rapidly, efficiency can no longer be measured by performance and cost alone. We show why incorporating sustainability is increasingly important for the design and operation of cloud applications."
+    },
+    {
+      "id": "seminars-326",
+      "path": "/seminars/326",
+      "kind": "seminar",
+      "timeline_pos": 23,
+      "title": "Beyond Brute Force: The Era of Adaptive Intelligence",
+      "start": "2026-12-18T18:30:00+03:30",
+      "end": "2026-12-18T19:30:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Kasra Hosseini",
+          "title": "Member of Technical Staff",
+          "org": "Adaption"
+        }
+      ],
+      "abstract": "The next generation of truly intelligent systems won't be defined by scale. The next unlock is architectural: systems that keep learning after deployment, closing the gap between a model's frozen training distribution and the evolving world it operates in.\nIn this talk, Kasra, a Member of Technical Staff at Adaption, will discuss moving past static AI toward systems that are malleable by design. He will dig into the technical foundations of continual, gradient-free learning: how models can update behavior without full retraining, while avoiding catastrophic forgetting and the compute cost of repeated fine-tuning cycles. The goal is AI that adapts to people, rather than the other way around."
+    },
+    {
+      "id": "round-tables-317",
+      "path": "/round-tables/317",
+      "kind": "round-table",
+      "timeline_pos": 24,
+      "title": "Rethinking the Role of Researchers in the Age of Artificial Intelligence",
+      "start": "2026-12-18T20:00:00+03:30",
+      "end": "2026-12-18T22:00:00+03:30",
+      "mode": "Online",
+      "performers": [
+        {
+          "name": "Mahdieh Soleymani Baghshah",
+          "title": "Associate Professor",
+          "org": "Sharif University of Technology"
+        },
+        {
+          "name": "Abolhassan Vaezi",
+          "title": "Assistant Professor of Physics",
+          "org": "Sharif University of Technology"
+        },
+        {
+          "name": "Kasra Alishahi",
+          "title": "Assistant Professor",
+          "org": "Sharif University of Technology"
+        },
+        {
+          "name": "Yousef Javaherian",
+          "title": "Senior AI Fundamentals Researcher",
+          "org": "Eucalyptus AI"
+        }
+      ],
+      "abstract": "With the rapid advancement of artificial intelligence, particularly the emergence of reasoning models and intelligent agents capable of generating scientific ideas, designing experiments, and independently carrying out various stages of the research process, fundamental questions have arisen about the future of science and the role of humans within it. In a world where AI is gradually evolving from an assistive tool into an active participant in scientific discovery, what will continue to distinguish human researchers?\nThese developments also invite us to reconsider deeper questions: Does discovering a new result necessarily mean understanding it? Can meaningful scientific progress be achieved without a profound understanding of a phenomenon? And if AI one day becomes capable of proposing hypotheses that go beyond the limits of human comprehension, how might the nature of knowledge and scientific explanation change?\nAt the same time, as the pace of knowledge production accelerates and AI capabilities continue to expand, the very nature of research may undergo a transformation. Should researchers continue to focus primarily on solving existing problems, or will their greatest value increasingly lie in identifying fundamental questions, choosing promising scientific directions, and challenging established assumptions? How can we strike a balance between rapid technological advancement and the pursuit of a deeper understanding of its underlying principles? And are current academic structures and evaluation criteria adequate for such a future?\nThis panel discussion aims to explore the future of research in the age of artificial intelligence—a time when not only the tools of science but also the definition of research, the meaning of creativity and scientific discovery, and the responsibility of researchers in shaping the direction of technological progress may all need to be reconsidered.\nUltimately, the central question is: How should the next generation of researchers define and establish their place in this rapidly evolving landscape, and what kinds of problems should they consider worth dedicating their scientific careers to in the years ahead?"
+    }
+  ]
+}

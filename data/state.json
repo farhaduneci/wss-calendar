@@ -1,0 +1,152 @@
+{
+  "closing": {
+    "hash": "a686cfea47610acb8a8edaadbe055e263e94858f30b78ad700f0fc5e61217ce6",
+    "modified": "20261216T161658Z",
+    "sequence": 0
+  },
+  "lab-lounge": {
+    "hash": "6da3de5e23864c6a8342adeaf086aa8fe93a5e1599223031e8f4b549efa744d9",
+    "modified": "20261216T161658Z",
+    "sequence": 0
+  },
+  "lunch": {
+    "hash": "99f331f82d5d631e59141c9838ccaf15292c324f9634460b7712639505ab1997",
+    "modified": "20261216T161658Z",
+    "sequence": 0
+  },
+  "poster-session": {
+    "hash": "b54a1f57b6f4d33d22379d857cdb46541afa8392074bc2a6bc1f8bc40d3f5871",
+    "modified": "20261216T161658Z",
+    "sequence": 0
+  },
+  "registration": {
+    "hash": "6ffdfdd3efcb3b8dc039e15f102242a161a662eb8e1f16ef3ca4e7c8bac25989",
+    "modified": "20261216T161658Z",
+    "sequence": 0
+  },
+  "round-tables-316": {
+    "hash": "2ca4f0fd9e2d8aea929d09da2b1baa8f404075bb884ad0af900ae9c8afd96e3f",
+    "modified": "20261216T161658Z",
+    "sequence": 0
+  },
+  "round-tables-317": {
+    "hash": "d9d85165cb565d5a80db9bccde2bb698d866a62abf732e23a3b35dbd59ec1544",
+    "modified": "20261216T161658Z",
+    "sequence": 0
+  },
+  "seminars-305": {
+    "hash": "eb32ebfae1c4ba6cfac261c1a3d4ed04f5c8a415b010a1e7aa9ce0f8c017c3d1",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-306": {
+    "hash": "4f72ffe343b2f8068b48b95469317ae186c77f7b9e684c99f84d9576fc42a9a0",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-307": {
+    "hash": "1e866268dd1ccf065992993464030f39f5de06c8640779fb4aeabdc48bcd5daf",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-308": {
+    "hash": "72a56ec87fe88bdb55cf86e1705da106d2e50790e01c71579920bfe23fd01e42",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-309": {
+    "hash": "6aa1977740ab410010067bd45b52473ef6d357563805f09411c8459c859c5a59",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-310": {
+    "hash": "9664533c30eaeaebe28e7da192f4bf47869eb4b3b2afaecb4de44a1c4870ed5e",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-311": {
+    "hash": "baab87286c0107f80bd5da0d1e92b2b2baa3eaa4c666c93bc3f2477ef2b65c11",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-312": {
+    "hash": "962d254fd25f300d83f571b2ab23b574083f45366a47dacdf678732d2ff8a654",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-313": {
+    "hash": "7e7145f97a3c4ef78e698c87bb73ad850705c3d87747de77608b6dd7b41f7c56",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-314": {
+    "hash": "906f94eda5044227c154c5d56e0f1c5507dda0d8a0c4048bfde7d884a9756bc6",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-315": {
+    "hash": "9a880b7b01d9447540a51c8f7911ad6f1752ef27ab063c7b59e20bb97d57f9a2",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-318": {
+    "hash": "f143985e2373f88da56e75f9474606a6347b5687d31a9e0009b07955f56c5738",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-319": {
+    "hash": "821d220f8e7ab704fcd2b1994cc7ebf0091e2c821b9390cf91950cb5dd812776",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-320": {
+    "hash": "4cdcf8d59954c7435973b03d69df3c83d8dad7655ce2e3f6294800d6ee2fab22",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-321": {
+    "hash": "40c92132dae9d08b9bb013c30b0ceacf2d15533b7e87997441cc7ebf37c20fd0",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-322": {
+    "hash": "9229e59d6184d327afe596320ea55371035e11ddb8855626e6c3211b9ee8c3db",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-323": {
+    "hash": "de5fce1b00d6d349dd493627d6265090172596e0fb179c8e7ebdfff28f6df193",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-324": {
+    "hash": "5ed5f3758d36e60376f12c10a971c9ced9902ea72975106709838b0c078f850c",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-325": {
+    "hash": "7177d41f3d4aa24e12d3fd2783a52dde337ac2adb6588ee872396da175efb29b",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-326": {
+    "hash": "6ce0c180b91ab35b09c9ae90d04e7800d80a18edf163cd3193cac47682443d78",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-327": {
+    "hash": "4d92e884d82ac0492c3ac6c490dac48891170a49493210bd268d4efe3f9cb57a",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-328": {
+    "hash": "36871973b805bf4c88ec357ade29029fbff6e0cfda3344f5f43f300001beeaa1",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  },
+  "seminars-329": {
+    "hash": "0f4e14f07c326bd6ab7ff9052d2e813ade6feeaae79f913a047b8d127c89d04d",
+    "modified": "20261216T162841Z",
+    "sequence": 1
+  }
+}
